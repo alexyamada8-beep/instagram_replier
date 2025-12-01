@@ -7,3 +7,7 @@ Steps in the process:
 3. Webhook sent from Meta to our server
 4. Our server recieves and parses request
 5. Our server generates 
+
+
+https://github.com/user-attachments/assets/e1a14502-80eb-4393-8f75-356006166253
+
